@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AutoRent Moldova — Аренда авто по всей Молдове</title>
+    <meta
+      name="description"
+      content="Современный сервис аренды авто в Молдове: Кишинёв, Бельцы, аэропорт. Онлайн-бронирование за 2 минуты."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#">AutoRent<span>MD</span></a>
+        <nav class="nav">
+          <a href="#fleet">Автопарк</a>
+          <a href="#advantages">Преимущества</a>
+          <a href="#how">Как арендовать</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="btn btn-outline" href="#booking">Забронировать</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="pill">Работаем 24/7 • Кишинёв • Бельцы • Аэропорт</p>
+            <h1>Аренда авто в Молдове<br />без залога и очередей</h1>
+            <p class="hero-text">
+              Современные автомобили, прозрачные условия и быстрое оформление.
+              Выбирайте машину онлайн и получайте её в удобной точке выдачи.
+            </p>
+            <div class="hero-cta">
+              <a class="btn" href="#booking">Подобрать авто</a>
+              <a class="btn btn-ghost" href="#fleet">Смотреть автопарк</a>
+            </div>
+            <ul class="stats">
+              <li><strong>120+</strong><span>автомобилей</span></li>
+              <li><strong>4.9/5</strong><span>рейтинг клиентов</span></li>
+              <li><strong>15 мин</strong><span>оформление заявки</span></li>
+            </ul>
+          </div>
+          <aside class="booking-card" id="booking">
+            <h2>Быстрое бронирование</h2>
+            <form id="bookingForm" class="booking-form">
+              <label>
+                Город получения
+                <select required>
+                  <option value="">Выберите город</option>
+                  <option>Кишинёв</option>
+                  <option>Бельцы</option>
+                  <option>Аэропорт Кишинёв</option>
+                </select>
+              </label>
+              <label>
+                Дата начала
+                <input type="date" required />
+              </label>
+              <label>
+                Дата возврата
+                <input type="date" required />
+              </label>
+              <label>
+                Класс автомобиля
+                <select>
+                  <option>Эконом</option>
+                  <option>Комфорт</option>
+                  <option>Бизнес</option>
+                  <option>SUV</option>
+                </select>
+              </label>
+              <button type="submit" class="btn">Показать доступные авто</button>
+              <p id="bookingMessage" class="booking-message" aria-live="polite"></p>
+            </form>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="fleet">
+        <div class="container">
+          <div class="section-head">
+            <h2>Популярные модели</h2>
+            <p>От городских хэтчбеков до вместительных кроссоверов.</p>
+          </div>
+          <div class="cards">
+            <article class="car-card">
+              <h3>Toyota Yaris</h3>
+              <p>Эконом • Автомат • 5 мест</p>
+              <div><strong>от 29 € / день</strong></div>
+            </article>
+            <article class="car-card">
+              <h3>Skoda Octavia</h3>
+              <p>Комфорт • Автомат • 5 мест</p>
+              <div><strong>от 42 € / день</strong></div>
+            </article>
+            <article class="car-card">
+              <h3>BMW X3</h3>
+              <p>SUV • Автомат • Полный привод</p>
+              <div><strong>от 79 € / день</strong></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="advantages">
+        <div class="container">
+          <div class="section-head">
+            <h2>Почему выбирают нас</h2>
+          </div>
+          <div class="features">
+            <div><h3>Прозрачные цены</h3><p>Без скрытых комиссий и доплат при выдаче.</p></div>
+            <div><h3>Техподдержка 24/7</h3><p>Всегда на связи в дороге по всей Молдове.</p></div>
+            <div><h3>Страховка включена</h3><p>Базовая страховка уже в стоимости аренды.</p></div>
+            <div><h3>Доставка авто</h3><p>Привезем машину к отелю, офису или в аэропорт.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how">
+        <div class="container">
+          <div class="section-head">
+            <h2>Как арендовать авто</h2>
+          </div>
+          <ol class="steps">
+            <li>Выберите даты и класс авто в форме бронирования.</li>
+            <li>Получите подтверждение менеджера в WhatsApp/Telegram.</li>
+            <li>Подпишите договор и заберите авто в удобной точке.</li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo" href="#">AutoRent<span>MD</span></a>
+          <p>Современный прокат автомобилей по всей Молдове.</p>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <p>+373 69 000 000</p>
+          <p>hello@autorent.md</p>
+        </div>
+        <div>
+          <h4>Адрес</h4>
+          <p>г. Кишинёв, бул. Штефан чел Маре, 120</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
